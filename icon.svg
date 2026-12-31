@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- The phone app's icon: the CRM's dark background and indigo, with the letters CRM -->
+  <rect width="512" height="512" fill="#080a0f"/>
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#10141d" stroke="#7c83ff" stroke-width="10"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="150" font-weight="700" fill="#c9ccff">CRM</text>
+</svg>
